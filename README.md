@@ -6,6 +6,13 @@ One inbox for WhatsApp, Messenger, Instagram, LinkedIn, Signal and email, with *
 
 Onebox runs entirely on your own computer. There is no Onebox account and no Onebox server: your chats and logins stay on your machine.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/inbox-dark.png">
+  <img src="screenshots/inbox.png" alt="Onebox showing one person's WhatsApp, Instagram and LinkedIn messages as a single thread, with a switch to choose which network a reply goes out on">
+</picture>
+
+<sub>Screenshots show made-up sample chats.</sub>
+
 ## Download
 
 **[Get the latest version](https://github.com/pascalstriangle/onebox/releases/latest)**
@@ -37,6 +44,12 @@ Unzip the folder anywhere and start `Onebox.exe`. If Windows shows "Windows prot
 - **To-dos** linked to the people they concern.
 - **Voice message transcription** that runs on your computer; recordings are not sent anywhere.
 - **AI (optional)**: summaries, reply suggestions and a time-limited autopilot, using your own Anthropic API key. Off until you add a key; messages go to Anthropic only when you use one of these features.
+
+## More screenshots
+
+| First start | Dark mode |
+| --- | --- |
+| ![The welcome screen with a button for each network that can be connected](screenshots/welcome.png) | ![The same thread in dark mode](screenshots/inbox-dark.png) |
 
 ## Networks
 
